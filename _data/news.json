@@ -1,5 +1,16 @@
 [
   {
+    "date": "Nov 23, 2026",
+    "type": "ANNOUNCEMENT",
+    "text": "Our paper **Cogent**, a modular cognitive architecture for simulating user interaction, will be presented at **USERSIM @ NeurIPS 2026**.",
+    "tags": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/pdf/2611.31559"
+      }
+    ]
+  },
+  {
     "date": "Nov 5, 2026",
     "type": "ANNOUNCEMENT",
     "text": "New research in the **New Future of Work Reader** examining  agentic delegation failures from a user perspective",
