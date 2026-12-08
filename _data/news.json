@@ -1,9 +1,13 @@
 [
   {
-    "date": "Nov 23, 2026",
+    "date": "Dec 8, 2026",
     "type": "ANNOUNCEMENT",
-    "text": "Our paper **Cogent**, a modular cognitive architecture for simulating user interaction, will be presented at **USERSIM @ NeurIPS 2026**.",
+    "text": "New research in the **New Future of Work Reader** examining COGENT, a modular cognitive architecture for simulating user interaction. This will be presented at **USERSIM @ NeurIPS 2026**.",
     "tags": [
+      {
+        "label": "Microsoft blog",
+        "url": "https://microsoft.github.io/nfw-reader/posts/cogent"
+      },
       {
         "label": "Preprint",
         "url": "https://arxiv.org/pdf/2611.31559"
