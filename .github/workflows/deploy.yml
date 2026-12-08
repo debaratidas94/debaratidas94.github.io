@@ -6,6 +6,7 @@ on:
       - master
       - main
     paths:
+      - "_data/**"
       - "assets/**"
       - "_plugins/**"
       - "**.bib"
@@ -34,6 +35,7 @@ on:
       - master
       - main
     paths:
+      - "_data/**"
       - "assets/**"
       - "_plugins/**"
       - "**.bib"
